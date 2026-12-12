@@ -5,6 +5,6 @@
     "gamemode": "SAMP",
     "players": 0,
     "maxplayers": 1000,
-    "api": "https://samp-studio.uz/"
+    "api": ""
   }
 ]
